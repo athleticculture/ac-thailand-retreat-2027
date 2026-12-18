@@ -195,7 +195,7 @@ h2{font-size:clamp(30px,4.6vw,52px)}h3{font-size:clamp(20px,2.2vw,26px)}p{margin
       <div><h2>The Big Buddha challenge.</h2><p class="lead">Take on one of Phuket's iconic hill climbs with an early-morning run or walk towards Big Buddha.</p><p>Challenge yourself, take in the views and experience a different side of Phuket.</p></div>
     </div>
     <div class="split rev reveal">
-      <div class="media m-three"><div><img src="patong-bangla.jpg" alt="Bangla Road at night under the Patong Beach sign" loading="lazy"></div><div><img src="patong-market.jpg" alt="Fresh mango at a Patong night market" loading="lazy"></div><div><img src="muay-thai.jpg" alt="A packed stadium watching a live Muay Thai fight" loading="lazy"></div></div>
+      <div class="media m-two"><div><img src="patong-bangla.jpg" alt="Bangla Road at night under the Patong Beach sign" loading="lazy"></div><div><img src="patong-market.jpg" alt="Fresh mango at a Patong night market" loading="lazy"></div></div>
       <div><h2>Experience more of Thailand.</h2><p>From local cafes and street markets to the nightlife of Patong and live Muay Thai fights, there'll be plenty of opportunities to experience Thailand beyond Fitness Street.</p><p>Join us for an evening exploring Patong, experiencing the famous Bangla Road and taking in a live Muay Thai fight.</p><p class="note">Optional experience at an additional cost.</p></div>
     </div>
     <div class="split reveal">
@@ -385,7 +385,7 @@ const inc=[['bed','8 days / 7 nights accommodation'],['map','Fitness Street orie
 document.getElementById('ilist').innerHTML=inc.map(([i,t])=>`<li><svg viewBox="0 0 24 24" aria-hidden="true">${icon[i]}</svg><span>${t}</span></li>`).join('');
 
 const venues=[['Kong','','venue-kong.jpg'],['Pirate Camp','','venue-pirate.jpg'],['Ludus','','venue-ludus.jpg'],
-  ['Superfit','','venue-superfit.jpg'],['Unit 27','','venue-unit27.jpg'],['Tiger Muay Thai','branded boxing rings','',true]];
+  ['Superfit','','venue-superfit.jpg'],['Unit 27','','venue-unit27.jpg'],['Tiger Muay Thai','','muay-thai.jpg',true]];
 document.getElementById('venues').innerHTML=venues.map(([n,d,f,o])=>`<div class="venue">${f?`<img src="${f}" alt="${n} training facility" loading="lazy">`:''}<div class="nm"><h3>${n}</h3>${o?'<span class="opt">Optional · extra cost</span>':''}</div></div>`).join('');
 
 const days=[
