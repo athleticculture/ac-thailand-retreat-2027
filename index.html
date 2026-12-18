@@ -143,7 +143,7 @@ h2{font-size:clamp(30px,4.6vw,52px)}h3{font-size:clamp(20px,2.2vw,26px)}p{margin
 .venues{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .venue{position:relative;aspect-ratio:4/3;overflow:hidden;background:#53555A}.venue .ph,.venue>img{position:absolute;inset:0}.venue .ph{padding-bottom:58px}
 .venue .nm{position:absolute;left:0;right:0;bottom:0;padding:16px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;gap:8px}
-.venue .nm h3{font-size:20px}.venue .opt{font-size:12px;background:#fff;color:var(--k);padding:4px 8px;font-weight:600;white-space:nowrap}
+.venue .nm:has(.opt){flex-direction:column-reverse;align-items:flex-start}.venue .nm h3{font-size:20px}.venue .opt{font-size:12px;background:#fff;color:var(--k);padding:4px 8px;font-weight:600;white-space:nowrap}
 @media(max-width:860px){.fac-head{grid-template-columns:1fr}.venues{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.venues{grid-template-columns:1fr}}
 </style>
