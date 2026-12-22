@@ -259,7 +259,7 @@ h2{font-size:clamp(30px,4.6vw,52px)}h3{font-size:clamp(20px,2.2vw,26px)}p{margin
   <div class="wrap">
     <div class="reveal" style="max-width:760px"><h2>Your Athletic Culture crew.</h2><p class="lead" style="margin-top:20px">Experience Thailand alongside the Athletic Culture team. From training alongside you to coordinating activities, sharing our favourite spots and helping you navigate Fitness Street, we'll be there to help you make the most of your week.</p></div>
     <div class="hosts reveal">
-      <div class="host"><h3>Connor</h3><p class="role">Coach, Connor Basham Fitness</p><p>Connor will be training alongside you all week, leading sessions, sharing his favourite spots on Fitness Street and making sure everyone gets the most out of the experience.</p></div>
+      <div class="host"><h3>Connor Basham</h3><p class="role">Founder of Athletic Culture</p><p>With over a decade in the health and fitness industry, Connor is passionate about bringing people together through training, building genuine connections and creating memorable shared experiences.</p><p style="margin-top:12px">Having spent time training on Phuket's iconic Fitness Street, Connor has created this retreat to give people the opportunity to step outside their comfort zone, challenge themselves and experience fitness in a completely different environment.</p><p style="margin-top:12px">He'll be training alongside you throughout the week, sharing his favourite spots and making sure everyone gets the most out of their time in Thailand.</p></div>
       <div class="host"><h3>Zahlia</h3><p class="role">Photographer &amp; videographer</p><p>Zahlia is Athletic Culture's resident photographer and videographer. She'll be capturing the training, the adventures and everything in between, so you come home with professional photos and video to remember the week.</p></div>
     </div>
   </div>
@@ -385,7 +385,7 @@ const inc=[['bed','8 days / 7 nights accommodation'],['map','Fitness Street orie
 document.getElementById('ilist').innerHTML=inc.map(([i,t])=>`<li><svg viewBox="0 0 24 24" aria-hidden="true">${icon[i]}</svg><span>${t}</span></li>`).join('');
 
 const venues=[['Kong','','venue-kong.jpg'],['Pirate Camp','','venue-pirate.jpg'],['Ludus','','venue-ludus.jpg'],
-  ['Superfit','','venue-superfit.jpg'],['Unit 27','','venue-unit27.jpg'],['Tiger Muay Thai','','muay-thai.jpg',true]];
+  ['Superfit','','venue-superfit.jpg'],['Unit 27','','venue-unit27.jpg'],['Tiger Muay Thai','','WhatsApp%20Image%202026-12-22%20at%209.52.48%20AM.jpeg',true]];
 document.getElementById('venues').innerHTML=venues.map(([n,d,f,o])=>`<div class="venue">${f?`<img src="${f}" alt="${n} training facility" loading="lazy">`:''}<div class="nm"><h3>${n}</h3>${o?'<span class="opt">Optional · extra cost</span>':''}</div></div>`).join('');
 
 const days=[
